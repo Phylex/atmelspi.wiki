@@ -22,4 +22,3 @@ The structure is similar to this:
                 +-----------+      |    SPI-     |O-----------O|    SPI-    |      +---------- +
                 | TX-Packet | ---> |  Hardware   |O-----------O|  Hardware  | ---> | RX-Packet |
                 +-----------+      +=============+             +============+      +---------- +
-
